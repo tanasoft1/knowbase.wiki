@@ -1,4 +1,3 @@
-```
 # Cluster setup
 
 ## All nodes
