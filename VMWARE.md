@@ -1,6 +1,11 @@
 # kubernetes 
 * zoruilj vmware uusgehed cpu 2 ram 4 hard 100 bhad bolno (master)
 
+network doorh songoh hergetei
+
+Network adapter 1
+[VM Network (WAN) (Connected)](https://192.168.2.20/ui/#/host/networking/portgroups/HaNetwork-VM%20Network%20(WAN))
+
 # network tohrigoo buyu ip hayg zooh
 
 
