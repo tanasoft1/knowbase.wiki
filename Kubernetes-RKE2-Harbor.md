@@ -10,7 +10,7 @@ configs:
   "registry.tanasoft.mn":
     auth:
       username: admin # this is the registry username
-      password: bQaKBfx7w5l3 # this is the registry password
+      password: password # this is the registry password
     tls:
       insecure_skip_verify: true
 ```
