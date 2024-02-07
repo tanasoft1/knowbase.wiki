@@ -6,11 +6,13 @@
 sudo vim /etc/hosts
 ```
 
+Доорхийг оруулна
+
 ```
 192.168.2.26 registry.tanasoft.mn
 ```
 
-
+RKE2
 
 ```sh
 sudo vim /etc/rancher/rke2/registries.yaml
