@@ -2,7 +2,7 @@
 
 
 ```sh
-/etc/rancher/rke2/registries.yaml
+sudo vim /etc/rancher/rke2/registries.yaml
 ```
 
 ```yaml
