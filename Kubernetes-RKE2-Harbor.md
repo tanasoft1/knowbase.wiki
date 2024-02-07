@@ -14,3 +14,8 @@ configs:
     tls:
       insecure_skip_verify: true
 ```
+
+```bash
+sudo systemctl restart rke2-agent.service -> worker node
+sudo systemctl restart rke2-server.service -> master node
+```
