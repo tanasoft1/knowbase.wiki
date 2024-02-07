@@ -1,5 +1,16 @@
 ## Harbor-ийг kubernetes дээр тохируулах
 
+Бүх worker node дээр доорхийг хийнэ.
+
+```sh
+sudo vim /etc/hosts
+```
+
+```
+192.168.2.26 registry.tanasoft.mn
+```
+
+
 
 ```sh
 sudo vim /etc/rancher/rke2/registries.yaml
