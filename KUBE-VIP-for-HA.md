@@ -60,3 +60,7 @@ VIP шалгах
 ```sh
 ping 192.168.2.80
 ```
+
+[gitlab](https://gitlab.com/monachus/channel/-/tree/master/resources/2021-09-07-ha-rke2-kube-vip-rancher)
+[video](https://www.youtube.com/watch?v=QqSgiezqMAA)
+[kube vip daemon](https://kube-vip.io/docs/installation/daemonset/#kube-vip-as-ha-load-balancer-or-both)
