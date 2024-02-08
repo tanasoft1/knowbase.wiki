@@ -2,7 +2,8 @@
 ### Server Node буюу master тохируулах
 --------------
 #### 0. Pre
-[HA](https://docs.rke2.io/install/ha) байхын тулд хамгийн анхны `server node` тохируулахдаа VIP-ийг (kube vip байж болно) `tls-san` дээр хийж өгнө. Мөн дараах `cluster`-луу холбогдох `node` үүдээр холбогдох `server` болон `tls-san` тохиргоо дээр `VIP` ашиглана. 
+[HA](https://docs.rke2.io/install/ha) байхын тулд хамгийн анхны `server node` тохируулахдаа VIP-ийг (kube vip байж болно) `tls-san` дээр хийж өгнө. Мөн дараах `cluster`-луу холбогдох `node` үүдээр холбогдох `server` болон `tls-san` тохиргоо дээр `VIP` ашиглана. Kube VIP тохируулахыг `KUBE VIP for HA RKE2` хэсгээс харна уу.
+
 
 hostname тохируулах master болон worker буюу бүх node дээр хийнэ.
 
