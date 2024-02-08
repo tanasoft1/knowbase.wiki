@@ -1,6 +1,6 @@
 # Install
 
-Keepalived суулгах.
+Keepalived суулгах. [keepalived doc](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/load_balancer_administration/ch-initial-setup-vsa)
 
 ```sh
 sudo apt install keepalived
