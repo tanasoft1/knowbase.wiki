@@ -125,7 +125,7 @@ openssl pkcs12 -in filename.pfx -nocerts -out key.pem
 ```
 openssl rsa -in key.pem -out vix-server.key
 ```
-3. ### Nginx тохируулах
+3. ### Nginx config тохируулах
 ```
 server {
 	listen 443 ssl
