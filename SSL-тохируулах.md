@@ -12,8 +12,7 @@
 - [Types of SSL certificate](#ssltypes)
 - [SSL certificate file formats](#ssl_formats)
 - [Sectigo Certification Authority && ITools](#sec_itools)
-- [SSL certificate request](#cert_request)
-- [SSL verification steps](#verification)
+- [SSL certificate request process](#cert_request)
 - [Configuring SSL certificate on nginx ](#configure)
 - [TLDR](#tldr)
 
