@@ -31,6 +31,8 @@ KVVERSION=$(curl -sL https://api.github.com/repos/kube-vip/kube-vip/releases | j
 export KVVERSION=v0.7.0
 ```
 
+### Install
+
 rke2 manifests тохиргоо дотор kube vip yaml хуулах
 ```sh
 curl -s https://kube-vip.io/manifests/rbac.yaml > /var/lib/rancher/rke2/server/manifests/kube-vip-rbac.yaml
@@ -52,6 +54,9 @@ kube-vip manifest daemonset \
     --services \
     --inCluster | tee /var/lib/rancher/rke2/server/manifests/kube-vip.yaml
 ```
+
+### Check
+
 Pod ажиллаж байгааг шалгах
 ```sh
 k get po -n kube-system | grep kube-vip
