@@ -1,7 +1,7 @@
 # Install
 
 Keepalived суулгах. [keepalived doc](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/load_balancer_administration/ch-initial-setup-vsa)
-
+[config doc](https://keepalived.readthedocs.io/en/latest/configuration_synopsis.html#vrrp-instance-definitions-synopsis)
 ```sh
 sudo apt install keepalived
 ```
