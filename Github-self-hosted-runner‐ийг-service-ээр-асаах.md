@@ -1,3 +1,7 @@
+```sh
+sudo usermod -a -G docker <USER>
+```
+
 Хэрвээ github runner ажиллаж байгаа бол зогсоо
 
 ```sh 
