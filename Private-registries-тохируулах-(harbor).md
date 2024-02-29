@@ -11,6 +11,14 @@ sudo su
 ```
 
 ```sh
+vim /etc/hosts
+```
+
+```sh
+192.168.2.50 registry.tanasoft.mn
+```
+
+```sh
 mkdir /etc/rancher/rke2
 ```
 
