@@ -32,6 +32,8 @@ configs:
     auth:
       username: user 
       password: pass
+    tls:
+      insecure_skip_verify: true
 ```
 
 хэрвээ master бол
