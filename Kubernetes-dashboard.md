@@ -10,6 +10,12 @@ Helm ашиглан суулгадаг doc уншиж суулгана.
 kubectl port-forward -n kubernetes-dashboard svc/kubernetes-dashboard-kong-proxy 8443:443 --address 192.168.2.81
 ```
 
+Мөн NodePort ашиглан хандаж болно.
+
+```shell
+kubectl patch service kubernetes-dashboard-kong-proxy -n kubernetes-dashboard --type='json' -p '[{"op":"replace","path":"/spec/type","value":"NodePort"}]'
+```
+
 ## Creating sample user
 
 Kubernetes dashboard дээр шинэ хэрэглэгч үүсгэх, энэ хэрэглэгч дээр админ зөвшөөрлийг өгч  хэрэглэгчтэй холбогдсон токен ашиглан kubernetes dashboard-луу хандах болно.
