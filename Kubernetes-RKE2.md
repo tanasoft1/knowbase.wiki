@@ -129,6 +129,17 @@ token: <token from server node>
 systemctl start rke2-agent.service
 ```
 
+### Version songoj suulgah
+
+```sh
+curl -sfL https://get.rke2.io/ | sudo INSTALL_RKE2_TYPE="agent" INSTALL_RKE2_VERSION="v1.27.10+rke2r1" sh -
+```
+```sh
+sudo mkdir -p /etc/rancher/rke2/ && sudo tee /etc/rancher/rke2/config.yaml > /dev/null <<EOT
+server: https://pmaster:9345/
+token: K1041e3c1728a9c5e0134f239af05072ac5bcff2acf71308e11dfe0424d8db36979::server:a048a1442f409690c45e61fd32b3e0fc
+EOT
+```
 
 ### Node ustgaad dahij join hiihed node password reject aldaa garval
 https://exploit.cz/solved-failed-to-configure-agent-node-password-rejected-duplicate-hostname-or-contents-rke2-k3s/
