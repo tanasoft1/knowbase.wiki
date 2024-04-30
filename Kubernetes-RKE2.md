@@ -130,4 +130,9 @@ systemctl start rke2-agent.service
 ```
 
 
+### Node ustgaad dahij join hiihed node password reject aldaa garval
+https://exploit.cz/solved-failed-to-configure-agent-node-password-rejected-duplicate-hostname-or-contents-rke2-k3s/
 
+```sh
+kubectl -n kube-system delete secrets <agent-node-name>.node-password.rke2
+```
