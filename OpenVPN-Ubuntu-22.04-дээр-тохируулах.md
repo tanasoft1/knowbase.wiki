@@ -1,4 +1,8 @@
-1.  ### client.conf, openvpncredentials.txt гэсэн файлуудыг
+1.  ### OpenVPN суулгах
+```
+sudo apt-get install openvpn
+```
+2.  ### client.conf, openvpncredentials.txt гэсэн файлуудыг
 ```
 /etc/openvpn 
 ```
@@ -8,7 +12,7 @@
 {vpnpassword}
 ```
 
-2.  ### client.conf тохируулах
+3.  ### client.conf тохируулах
 ```
 sudo vim /etc/openvpn/client.conf
 ```
