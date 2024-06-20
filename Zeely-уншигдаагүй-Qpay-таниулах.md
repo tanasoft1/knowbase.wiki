@@ -9,6 +9,8 @@
 - [QpayInvoice paid төлвийг болиулах](#updateQpayInvoice)
 - [BaStmt төлөв болон TxnDesc update хийх](#updateBaStmt)
 - [Дахин гүйлгээг хийх зорилгоор Message produce хийх](#produceSms)
+- [Гүйлгээ хийгдсэн эсэхийг шалгах](#checkTxn)
+
 
 ## 🧐 Хуулганаас гүйлгээг нь шалгана<a name = "checkBaStmt"></a>
 6/14 нд гүйлгээ нь орж ирээд амжилттай төлөвт шилжсэн байна.
@@ -54,6 +56,9 @@ Produce хийх body
 {"StmtId": 3859650}
 ```
 ![image](https://github.com/tanasoft1/knowbase/assets/55239217/bc78aeec-f2cf-4557-8fb9-99a39abbc6aa)
+
+## 🧐 Гүйлгээ хийгдсэн эсэхийг шалгах <a name = "checkTxn"></a>
+![image](https://github.com/tanasoft1/knowbase/assets/55239217/018dec1e-6a86-4aa2-b214-60a50f765160)
 
 
 
