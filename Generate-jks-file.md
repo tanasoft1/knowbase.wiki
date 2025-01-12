@@ -1,3 +1,4 @@
+# p12 file uusgeh
 // crt bolon key file ashiglan p12 file uusgeh
 // name --> alias name. #xyp
 // password --> password. #hurdan
@@ -9,6 +10,7 @@ openssl pkcs12 -export -legacy \
   -name "xyp" \
   -out /Users/katze/key/client.p12
 
+# jks file uusgeh
 // gargaj avsan p12 file aaraa jks file uusgeh
 // password --> password. #hurdan
 keytool -importkeystore \
