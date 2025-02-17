@@ -1,4 +1,3 @@
-# Deploying Node.js Application with Argo CD, Kubernetes, Helm, and GitHub Container Registry (GHCR)
 
 This guide provides a step-by-step approach to deploying a Node.js application using **Argo CD**, **Kubernetes**, **Helm**, and **GitHub Container Registry (GHCR)**. The CI/CD pipeline leverages **GitHub Actions** for automation.
 
