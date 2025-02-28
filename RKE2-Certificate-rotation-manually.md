@@ -17,4 +17,15 @@ sudo cp /etc/rancher/rke2/rke2.yaml ~/.kube/config
 ```
 systemctl start rke2-server
 ```
+```
+sudo cp registry.tanasoft.mn-ca.crt /usr/local/share/ca-certificates/registry.tanasoft.mn-ca.crt
+```
+
+```
+sudo update-ca-certificates
+```
+
+```
+sudo systemctl restart rke2-server
+```
 
