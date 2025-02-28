@@ -18,6 +18,10 @@ sudo cp /etc/rancher/rke2/rke2.yaml ~/.kube/config
 systemctl start rke2-server
 ```
 ```
+openssl s_client -connect registry.tanasoft.mn:443 -showcerts </dev/null
+```
+
+```
 sudo cp registry.tanasoft.mn-ca.crt /usr/local/share/ca-certificates/registry.tanasoft.mn-ca.crt
 ```
 
