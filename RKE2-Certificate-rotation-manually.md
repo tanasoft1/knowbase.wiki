@@ -33,3 +33,7 @@ sudo update-ca-certificates
 sudo systemctl restart rke2-server
 ```
 
+```
+sudo systemctl restart rke2-agent
+```
+
