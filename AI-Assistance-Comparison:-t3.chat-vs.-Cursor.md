@@ -1,7 +1,5 @@
 ## Overview
 
-A team of 13 developers is deciding between **t3.chat** and **Cursor** for AI assistance. Below are key points comparing the two, tailored to team needs as of March 6, 2025.
-
 ---
 
 ## t3.chat
